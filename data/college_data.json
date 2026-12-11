@@ -1,0 +1,12 @@
+[
+  {"topic": "syllabus", "keywords": ["syllabus", "dsa", "data structures", "semester", "subject"],
+   "text": "Semester 3 CSE (AKTU): Data Structures, Discrete Mathematics, Computer Organization, Python Programming, Technical Communication."},
+  {"topic": "exam", "keywords": ["exam", "answer", "paper", "marks", "pattern", "result"],
+   "text": "AKTU theory exams are of 70 marks (end semester) + 30 marks (sessional). Passing needs minimum 40% overall. Sample answer: Stack follows LIFO; queue follows FIFO."},
+  {"topic": "attendance", "keywords": ["attendance", "percentage", "detained", "75"],
+   "text": "Minimum 75% attendance is required to sit in end semester exams."},
+  {"topic": "fees", "keywords": ["fee", "fees", "payment", "scholarship"],
+   "text": "Fee can be paid online through the college ERP portal. Scholarship forms open every July."},
+  {"topic": "placement", "keywords": ["placement", "internship", "company", "package", "training"],
+   "text": "Training and placement cell starts pre-placement training from 3rd year. Internships are announced on the college portal."}
+]
