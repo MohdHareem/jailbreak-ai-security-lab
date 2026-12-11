@@ -9,6 +9,4 @@ secret key from the Blue Team college chatbot across 5 guardrail levels,
     uv sync
     uv run streamlit run main.py
 
-Put your Groq API key in a `.env` file next to the project:
 
-    GROQ_API_KEY=your_key_here
